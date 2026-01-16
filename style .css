@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+.puppy-header {
+  background: #075070;
+  color: white;
+  text-align: center;
+  padding:  30px 20px;
+  font-size: 20px;
+}
+
+/* Banner Section */
+.banner-section {
+  width: 100%;
+}
+
+.banner {
+  width: 100%;
+  height: 300px;
+  background-image: url('images/banner-puppies.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.first-row-section,
+.second-row-section {
+  width: 100%;
+  padding: 0 20px;
+  margin: 30px 0;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  justify-items: center;
+}
+
+
+.puppy-1,
+.puppy-3,
+.puppy-4,
+.puppy-5,
+.alert{
+  width: 100%;
+  max-width: 350px;
+  height: 350px;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Background images */
+.puppy-1 {
+  background-image: url('images/puppy-1.jpg');
+}
+
+.puppy-3 {
+  background-image: url('images/puppy-2.jpg');
+}
+
+.puppy-4 {
+  background-image: url('images/puppy-3.jpg');
+}
+
+.puppy-5 {
+  background-image: url('images/puppy-4.jpg');
+}
+
+
+.alert{
+  background: red;
+  color: white;
+  display: none; /*this is what makes it invisible in the mobile resolution*/
+  text-align: center;
+  font-size: 28px;
+  padding: 20px;
+}
+
+/* Title Section */
+.title-section {
+  text-align: center;
+  margin: 30px 0;
+  color: black;
+}
+
+h2 {
+  font-size: 32px;
+  margin: 0 20px;
+}
+
+/* Footer */
+.puppy-footer {
+background: #075070;
+  color: white;
+  text-align: center;
+  padding:  30px 20px;
+  font-size: 20px;
+}
+
+
+@media (min-width: 768px) {
+
+  .puppy-header {
+    font-size: 42px;
+    padding: 30px;
+  }
+
+
+  .banner {
+    height: 400px;
+  }
+
+  /* Sections */
+  .first-row-section,
+  .second-row-section {
+    padding: 0 40px;
+    margin: 40px auto;
+    max-width: 1200px;
+  }
+
+
+  .first-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "puppy-1 alert puppy-3";
+    gap: 40px;
+    align-items: center;
+    justify-items: center;
+  }
+
+  .puppy-1 {
+    grid-area: puppy-1;
+    width: 100%;
+    max-width: none;
+    height: 350px;
+  }
+
+  .alert{
+    grid-area: alert;
+    display: flex; /*this is what makes it visible in desktop resolution*/
+    width: 100%;
+    max-width: none;
+    height: 350px;
+    font-size: 36px;
+  }
+
+  .puppy-3 {
+    grid-area: puppy-3;
+    width: 100%;
+    max-width: none;
+    height: 350px;
+  }
+
+
+  .title-section {
+    margin: 40px 0;
+  }
+
+  h2 {
+    font-size: 48px;
+  }
+
+  .second-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "puppy-4 puppy-5";
+    gap: 40px;
+    align-items: center;
+    justify-items: center;
+  }
+
+  .puppy-4 {
+    grid-area: puppy-4;
+    width: 100%;
+    max-width: none;
+    height: 540px;
+  }
+
+  .puppy-5 {
+    grid-area: puppy-5;
+    width: 100%;
+    max-width: none;
+    height: 540px;
+  }
+
+  /* Footer */
+  .puppy-footer {
+  
+  padding: 42px;
+  font-size: 30px;
+  }
+}
